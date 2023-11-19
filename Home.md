@@ -4,13 +4,13 @@ _A library of miscellaneous utility functions and classes that I've created for 
 
 ## Config
 
-* ConfigStore: A generic configuration class that persists values in a text file.
++ ConfigStore: A generic configuration class that persists values in a text file.
 
 ## DotNet
 _Some general helper classes for use with .NET Windows.Forms_
 
-* CustomMainMenu: Builds a full MainMenu from a supplied configuration.
-* CustomToolBar: Builds a ToolBar from a supplied configuration.
++ CustomMainMenu: Builds a full MainMenu from a supplied configuration.
++ CustomToolBar: Builds a ToolBar from a supplied configuration.
 
 ## Textfile
 _Utility functions for reading from text files_
